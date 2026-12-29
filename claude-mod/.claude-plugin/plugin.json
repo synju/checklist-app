@@ -1,0 +1,14 @@
+{
+  "name": "checklist",
+  "version": "0.1.0",
+  "description": "A live checklist in a pane. Claude and the user tick the same list.",
+  "types": "./types/index.d.ts",
+  "userConfig": {
+    "folder": {
+      "type": "string",
+      "title": "Checklist folder",
+      "description": "The folder for the checklist files. Each project gets a subfolder.",
+      "default": "~/.local/share/claude-checklists"
+    }
+  }
+}

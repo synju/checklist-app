@@ -1,0 +1,13 @@
+[package]
+name = "checklist-tui"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+jiff = "1.1.1"
+ratatui = "0.30.2"
+serde_json = { version = "1.0.157", features = ["preserve_order"] }
+
+[profile.release]
+strip = true
+lto = true

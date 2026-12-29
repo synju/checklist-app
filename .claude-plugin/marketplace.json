@@ -1,0 +1,5 @@
+{
+  "name": "checklist-app",
+  "owner": { "name": "synju" },
+  "plugins": [{ "name": "checklist", "source": "./claude-mod" }]
+}
